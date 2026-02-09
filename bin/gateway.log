@@ -1,0 +1,212 @@
+[[6/1/2026 | 12:19:14] 	 INFO] hay khedmet
+[[6/1/2026 | 12:20:2] 	 INFO] hay khedmet
+[[6/1/2026 | 12:23:39] 	 INFO] hay khedmet
+[[6/1/2026 | 12:24:41] 	 INFO] hay khedmet
+[[6/1/2026 | 12:25:43] 	 INFO] hay khedmet
+[6/2/2026 | 12:33:23] 	 [INFO] hay khedmet
+[6/2/2026 | 12:36:0] 	 [INFO] hay khedmet
+[6/2/2026 | 12:43:14] 	 [INFO] hay khedmet
+[6/2/2026 | 12:45:48] 	  hay khedmet
+[6/2/2026 | 12:47:37] 	 [INFO] hay khedmet
+[6/2/2026 | 18:11:52]	 [INFO] hay khedmet
+[6/2/2026 | 18:16:5]	 [INFO] CPU: x86_64
+[6/2/2026 | 18:20:59]	 [INFO] CPU: x86_64
+[6/2/2026 | 18:22:52]	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:10] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:10] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:10] 	 [INFO] Memory: 899820 KB used / 4025932 KB total
+[6/2/2026 | 19:17:10] 	 [INFO] Uptime: 20h 6m 0s
+[6/2/2026 | 19:17:10] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:15] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:15] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:15] 	 [INFO] Memory: 899568 KB used / 4025932 KB total
+[6/2/2026 | 19:17:15] 	 [INFO] Uptime: 20h 6m 5s
+[6/2/2026 | 19:17:15] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:20] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:20] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:20] 	 [INFO] Memory: 899568 KB used / 4025932 KB total
+[6/2/2026 | 19:17:20] 	 [INFO] Uptime: 20h 6m 10s
+[6/2/2026 | 19:17:20] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:25] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:25] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:25] 	 [INFO] Memory: 899568 KB used / 4025932 KB total
+[6/2/2026 | 19:17:25] 	 [INFO] Uptime: 20h 6m 15s
+[6/2/2026 | 19:17:25] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:30] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:30] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:30] 	 [INFO] Memory: 899568 KB used / 4025932 KB total
+[6/2/2026 | 19:17:30] 	 [INFO] Uptime: 20h 6m 20s
+[6/2/2026 | 19:17:30] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:35] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:35] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:35] 	 [INFO] Memory: 899820 KB used / 4025932 KB total
+[6/2/2026 | 19:17:35] 	 [INFO] Uptime: 20h 6m 25s
+[6/2/2026 | 19:17:35] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:40] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:40] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:40] 	 [INFO] Memory: 899820 KB used / 4025932 KB total
+[6/2/2026 | 19:17:40] 	 [INFO] Uptime: 20h 6m 30s
+[6/2/2026 | 19:17:40] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 19:17:45] 	 [INFO] CPU: x86_64
+[6/2/2026 | 19:17:45] 	 [INFO] Kernel: 5.10.0-15-amd64
+[6/2/2026 | 19:17:45] 	 [INFO] Memory: 899820 KB used / 4025932 KB total
+[6/2/2026 | 19:17:45] 	 [INFO] Uptime: 20h 6m 35s
+[6/2/2026 | 19:17:45] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.1.135
+
+[6/2/2026 | 23:26:44] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:26:44] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:44] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:26:46] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:47] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:26:48] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:49] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:26:50] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:26:50] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:52] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:53] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:26:54] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:26:54] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:56] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:26:56] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:58] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:26:59] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:26:59] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:0] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:2] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:2] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:4] 	 [WARN] Temperature: abnormal value
+[6/2/2026 | 23:27:4] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:5] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:6] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:8] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:8] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:9] 	 [WARN] Temperature: abnormal value
+[6/2/2026 | 23:27:10] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:11] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:12] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:14] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:14] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:14] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:16] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:17] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:18] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:19] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:20] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:20] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:22] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:23] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:24] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:24] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:26] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:26] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:28] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:29] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:29] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:30] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:32] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:32] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:34] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:34] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:35] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:36] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:38] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:38] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:39] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:40] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:41] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:42] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:44] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:44] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:44] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:46] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:47] 	 [WARN] Humidity: abnormal value
+[6/2/2026 | 23:27:48] 	 [INFO] Pressure: normal value
+[6/2/2026 | 23:27:49] 	 [INFO] Temperature: normal value
+[6/2/2026 | 23:27:50] 	 [INFO] Humidity: normal value
+[6/2/2026 | 23:27:50] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:40] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:28:40] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:40] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:28:42] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:43] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:28:44] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:45] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:28:46] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:46] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:28:48] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:49] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:28:50] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:28:50] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:52] 	 [WARN] Humidity: abnormal value
+[9/2/2026 | 11:28:52] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:54] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:55] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:28:55] 	 [WARN] Humidity: abnormal value
+[9/2/2026 | 11:28:56] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:28:58] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:28:58] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:29:0] 	 [WARN] Temperature: abnormal value
+[9/2/2026 | 11:29:0] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:38:38] 	 [INFO] CPU: x86_64
+[9/2/2026 | 11:38:38] 	 [INFO] Kernel: 5.10.0-15-amd64
+[9/2/2026 | 11:38:38] 	 [INFO] Memory: 902312 KB used / 4025932 KB total
+[9/2/2026 | 11:38:38] 	 [INFO] Uptime: 26h 49m 12s
+[9/2/2026 | 11:38:38] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.100.62
+
+[9/2/2026 | 11:38:43] 	 [INFO] CPU: x86_64
+[9/2/2026 | 11:38:43] 	 [INFO] Kernel: 5.10.0-15-amd64
+[9/2/2026 | 11:38:43] 	 [INFO] Memory: 902320 KB used / 4025932 KB total
+[9/2/2026 | 11:38:43] 	 [INFO] Uptime: 26h 49m 17s
+[9/2/2026 | 11:38:43] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.100.62
+
+[9/2/2026 | 11:38:48] 	 [INFO] CPU: x86_64
+[9/2/2026 | 11:38:48] 	 [INFO] Kernel: 5.10.0-15-amd64
+[9/2/2026 | 11:38:48] 	 [INFO] Memory: 902320 KB used / 4025932 KB total
+[9/2/2026 | 11:38:48] 	 [INFO] Uptime: 26h 49m 22s
+[9/2/2026 | 11:38:48] 	 [INFO] Network interfaces:
+lo : 127.0.0.1
+eth0 : 192.168.100.62
+
+[9/2/2026 | 11:53:27] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:53:27] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:27] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:53:29] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:30] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:53:31] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:32] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:53:33] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:53:33] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:35] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:36] 	 [INFO] Humidity: normal value
+[9/2/2026 | 11:53:37] 	 [INFO] Temperature: normal value
+[9/2/2026 | 11:53:37] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:39] 	 [WARN] Humidity: abnormal value
+[9/2/2026 | 11:53:39] 	 [INFO] Pressure: normal value
+[9/2/2026 | 11:53:41] 	 [INFO] Pressure: normal value

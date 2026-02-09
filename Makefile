@@ -16,6 +16,8 @@ ARFLAGS = rcs
 SRC_DIR = src
 BUILD_DIR = build
 LIB_DIR = lib
+BIN_DIR = bin 
+BIN = bin/gateway
 
 # ========================
 # SENSOR module
@@ -46,11 +48,15 @@ SYSINFO_LIB = $(LIB_DIR)/libsysinfo.a
 LOGGER_SRC = $(SRC_DIR)/logger.c
 LOGGER_OBJ = $(LOGGER_SRC:$(SRC_DIR)/%.c=$(BUILD_DIR)/%.o)
 LOGGER_LIB = $(LIB_DIR)/liblogger.a
-
+#-------------------------
+# MAIN
+MAIN_SRC = $(SRC_DIR)/sensor_main.c
+MAIN_OBJ = $(BUILD_DIR)/sensor_main.o
 # ========================
 # Default target
 # ========================
-all: $(SENSOR_LIB) $(SYSINFO_LIB) $(LOGGER_LIB)
+#all: $(SENSOR_LIB) $(SYSINFO_LIB) $(LOGGER_LIB)
+all: $(BIN)
 
 # ========================
 # Create directories
@@ -67,6 +73,10 @@ $(LIB_DIR):
 $(BUILD_DIR)/%.o: $(SRC_DIR)/%.c | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c $< -o $@
 
+$(MAIN_OBJ): $(MAIN_SRC) | $(BUILD_DIR)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+
 # ========================
 # Static libraries
 # ========================
@@ -78,6 +88,10 @@ $(SYSINFO_LIB): $(SYSINFO_OBJ) | $(LIB_DIR)
 
 $(LOGGER_LIB): $(LOGGER_OBJ) | $(LIB_DIR)
 	$(AR) $(ARFLAGS) $@ $^
+#-------------------------
+#link binair
+$(BIN): $(MAIN_OBJ) $(SENSOR_LIB) $(SYSINFO_LIB) $(LOGGER_LIB)
+	$(CC) $^ -L$(LIB_DIR) -lsensor -lsysinfo -llogger -lpthread -o $@
 
 # ========================
 # Clean
